@@ -95,7 +95,7 @@ An application-aware, system-wide workload distribution platform that turns netw
 
 | Preview | Description | Stack | Links |
 |:---:|:---|:---|:---|
-| <img src="https://raw.githubusercontent.com/VivekRay19/NEURON/master/desktop/frontend/public/screenshot-dashboard.png" width="400" alt="NEURON Desktop Dashboard" /> | **NEURON Desktop Dashboard** — Real-time cluster monitoring with live worker cards, job queue visualization, and WebSocket-driven state updates. Built with Wails v2, React 18, and embedded Go backend. | `Go` `React 18` `Wails v2` `WebSocket` `Tailwind` | [Repo](https://github.com/VivekRay19/NEURON) • [Docs](https://github.com/VivekRay19/NEURON/tree/master/docs) |
+| <img src="https://opengraph.githubassets.com/1/VivekRay19/NEURON" width="400" alt="NEURON Repository" /> | **NEURON Desktop Dashboard** — Real-time cluster monitoring with live worker cards, job queue visualization, and WebSocket-driven state updates. Built with Wails v2, React 18, and embedded Go backend. *Dashboard screenshots not yet available in repository.* | `Go` `React 18` `Wails v2` `WebSocket` `Tailwind` | [Repo](https://github.com/VivekRay19/NEURON) • [Docs](https://github.com/VivekRay19/NEURON/tree/master/docs) |
 
 </div>
 
@@ -135,12 +135,9 @@ Three case studies demonstrating how design decisions shape the software I build
 - Wails v2 (Go + React 18) with embedded assets for single-binary distribution.
 - Zustand for client state; WebSocket for real-time coordinator→UI push.
 - Tailwind CSS for utility-first styling; custom gold/lavender/cyan palette matching the NEURON brand.
-- Desktop-specific features: NSIS installer, NSIS installer, background service management, system tray (stubbed).
+- Desktop-specific features: NSIS installer, background service management, system tray (stubbed).
 
-**Screenshots:**
-| Desktop Dashboard | Cluster Management | Guided Onboarding |
-|:---:|:---:|:---:|
-| <img src="https://raw.githubusercontent.com/VivekRay19/NEURON/master/desktop/frontend/public/screenshot-dashboard.png" width="300" alt="NEURON Desktop Dashboard" /> | <img src="https://raw.githubusercontent.com/VivekRay19/NEURON/master/desktop/frontend/public/screenshot-cluster.png" width="300" alt="NEURON Cluster Management" /> | <img src="https://raw.githubusercontent.com/VivekRay19/NEURON/master/desktop/frontend/public/screenshot-onboarding.png" width="300" alt="NEURON Guided Onboarding" /> |
+**Screenshots:** *Dashboard screenshots not yet available in repository. See [NEURON desktop frontend](https://github.com/VivekRay19/NEURON/tree/master/desktop/frontend) for implementation.*
 
 **Explore:** [Repository](https://github.com/VivekRay19/NEURON) • [Documentation](https://github.com/VivekRay19/NEURON/tree/master/docs) • [Adapter SDK](https://github.com/VivekRay19/NEURON/tree/master/pkg/adapter)
 
@@ -162,10 +159,7 @@ Three case studies demonstrating how design decisions shape the software I build
 - Semantic colour palette: Refugees (blue), Asylum (amber), IDPs (terracotta), Stateless (violet).
 - LocalStorage for "My Collection" notes and number formatting preferences (Indian vs. international).
 
-**Screenshots:**
-| Interactive Globe | Situation Dossier | Source Comparison |
-|:---:|:---:|:---:|
-| <img src="https://raw.githubusercontent.com/VivekRay19/displacement-explorer/main/public/screenshot-globe.png" width="300" alt="Displacement Explorer Globe" /> | <img src="https://raw.githubusercontent.com/VivekRay19/displacement-explorer/main/public/screenshot-dossier.png" width="300" alt="Displacement Explorer Dossier" /> | <img src="https://raw.githubusercontent.com/VivekRay19/displacement-explorer/main/public/screenshot-compare.png" width="300" alt="Displacement Explorer Compare" /> |
+**Screenshots:** *Interface screenshots not yet available in repository. See [live demo](https://displacement-explorer.vercel.app) for interactive exploration.*
 
 **Explore:** [Repository](https://github.com/VivekRay19/displacement-explorer) • [Live Demo](https://displacement-explorer.vercel.app) • [Documentation](https://github.com/VivekRay19/displacement-explorer/tree/main/docs)
 
@@ -192,7 +186,7 @@ Three case studies demonstrating how design decisions shape the software I build
 **Screenshots:**
 | Isometric Island View | Central Haat Trading | Fire Mini-Game |
 |:---:|:---:|:---:|
-| <img src="https://raw.githubusercontent.com/VivekRay19/islandhaat/main/public/assets/intro_background.jpg" width="300" alt="Island Haat Island View" /> | <img src="https://raw.githubusercontent.com/VivekRay19/islandhaat/main/public/assets/intro_background_clean.jpg" width="300" alt="Island Haat Haat Scene" /> | <img src="https://raw.githubusercontent.com/VivekRay19/islandhaat/main/public/assets/intro_background_clean.jpg" width="300" alt="Island Haat Fire Event" /> |
+| <img src="https://raw.githubusercontent.com/VivekRay19/islandhaat/main/public/assets/intro_background.jpg" width="300" alt="Island Haat Island View" /> | <img src="https://raw.githubusercontent.com/VivekRay19/islandhaat/main/public/assets/intro_background_clean.jpg" width="300" alt="Island Haat Haat Scene" /> | <img src="https://raw.githubusercontent.com/VivekRay19/islandhaat/main/public/assets/intro_background.jpg" width="300" alt="Island Haat Fire Event (uses island view as placeholder)" /> |
 
 **Explore:** [Repository](https://github.com/VivekRay19/islandhaat) • [Live Demo](https://islandhaat.vercel.app) • [Design Doc](https://github.com/VivekRay19/islandhaat/blob/main/DESIGN.md)
 

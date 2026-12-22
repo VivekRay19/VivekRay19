@@ -1,20 +1,45 @@
-# Vivek Ray
+<!-- HEADER: Animated Name Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1a1a2e,16213e,0f3460,c49102&height=260&section=header&text=Vivek%20Ray&fontSize=80&animation=fadeIn&fontAlignY=38&fontColor=ffffff&desc=Computer%20Science%20%C3%97%20Design%20|%20Systems%20%26%20Distributed%20Computing%20|%20Creative%20Developer&descAlignY=62&descSize=22&descColor=f0f0f0" alt="Vivek Ray — Computer Science × Design" width="100%">
+</p>
 
-**Systems-Focused Developer · Distributed Computing · Full-Stack Development**
-
-Building reliable software that operates close to the metal and scales across networks.
+<!-- TYPING ANIMATION -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3500&pause=1000&color=C49102&center=true&vCenter=true&width=720&lines=Computer+Science+%C3%97+Design+Student;Systems-Focused+Developer;Distributed+Computing+Enthusiast;Full-Stack+Developer;UI%2FUX+%26+Interaction+Design;Creative+Technologist" alt="Typing animation" width="100%">
+</p>
 
 ---
 
 ## About Me
 
-Computer Science student from Pune, India. I work across the stack—from low-level systems (Y86 assembly, socket networking, OS internals) to distributed platforms (NEURON) and real-time collaborative applications (VibeSync). My focus is on understanding how software actually executes on hardware, and applying that knowledge to build practical, complete products.
+**Computer Science student with a minor in Design at FLAME University, Pune.**
+
+I work at the intersection of systems engineering and visual design—building software that is technically rigorous and genuinely enjoyable to use. My focus spans distributed computing platforms, real-time collaborative applications, and interactive experiences where the underlying architecture and the user interface are designed together.
+
+- 🔭 **Engineering:** Distributed systems (NEURON), systems programming (C, Go, Rust), networking, full-stack development
+- 🎨 **Design:** UI/UX, interaction design, visual communication, creative technology, prototyping
+- ⚡ **Philosophy:** The best systems are invisible; the best interfaces feel inevitable
+
+---
+
+## Two Sides of My Work
+
+<div align="center">
+
+| Engineering | Design |
+|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=go,c,rust,python,git,linux,docker,kubernetes" height="40" alt="Engineering stack" /> | <img src="https://skillicons.dev/icons?i=figma,html,css,js,ts,react,tailwind,vite" height="40" alt="Design stack" /> |
+| **Systems & Distributed Computing**<br>Workload orchestration · Fault tolerance · gRPC · Consensus | **UI/UX & Visual Design**<br>User research · Prototyping · Design systems · Accessibility |
+| **Backend & Infrastructure**<br>SQLite · PostgreSQL · Neon · Supabase · CI/CD | **Creative Technology**<br>WebGL · Canvas · Phaser · Three.js · Generative art |
+| **Software Engineering**<br>Clean architecture · Testing · Observability · Documentation | **Interaction Design**<br>Micro-interactions · Motion · Responsive · Delight |
+
+</div>
 
 ---
 
 ## Technical Skills
 
-### Systems & Languages
+### Engineering
 `Go` `C` `Rust (foundation)` `Python` `TypeScript` `JavaScript` `Assembly (Y86)`
 
 ### Distributed Systems & Networking
@@ -23,14 +48,14 @@ Computer Science student from Pune, India. I work across the stack—from low-le
 ### Databases & Storage
 `SQLite` `PostgreSQL (Neon Serverless)` `Supabase` `Content-Addressed Storage (SHA-256)`
 
-### Frontend & Web
+### Frontend & Creative Tech
 `React 18` `Next.js 14 (App Router)` `Tailwind CSS` `Phaser 3` `Three.js` `ECharts` `Vite` `Wails v2`
+
+### Design Tools & Practice
+`Figma` `Principle` `Framer` `HTML/CSS` `SVG` `Canvas API` `Design Systems` `Prototyping`
 
 ### Infrastructure & Tooling
 `Linux` `Git` `GitHub Actions` `Vercel` `PowerShell` `zerolog` `Vitest`
-
-### Domains
-Distributed Computing · Workload Orchestration · Fault Tolerance · Real-time Collaboration · Data Visualization · Game Development
 
 ---
 
@@ -63,13 +88,19 @@ An application-aware, system-wide workload distribution platform that turns netw
 
 ---
 
-| Project | Description | Stack | Links |
-|---------|-------------|-------|-------|
-| **VibeSync** | Real-time collaborative music listening. Synchronized playback via SSE, drift-corrected audio engine, multi-provider catalog (Audius, YouTube, Verome), HMAC-SHA256 signed sessions, shared democratic queue, synced lyrics. | `Next.js 14` `React 18` `TypeScript` `Neon PostgreSQL` `SSE` `Tailwind` | [Repo](https://github.com/VivekRay19/VibeSync) · [Live](https://vibe-sync-hazel.vercel.app) |
-| **Displacement Explorer** | Independent academic data visualization platform for forced displacement research. UNHCR API v0 integration, source traceability with APA citations, 3D globe, multi-source crosswalks, exports (Excel/Word/CSV). Not an official UNHCR product. | `Next.js 14` `TypeScript` `ECharts` `Three.js` `Fuse.js` `Tailwind` | [Repo](https://github.com/VivekRay19/displacement-explorer) · [Live](https://displacement-explorer.vercel.app) |
-| **Who Is The Imposter?** | Offline-first pass-the-phone party game. 520+ words across 13 categories, natural balanced clue engine, multi-impostor support, persistent scoring, procedural Web Audio sound synthesis. | `React 18` `Vite` `TypeScript` `Tailwind` `Canvas Confetti` `Web Audio API` | [Repo](https://github.com/VivekRay19/who-is-the-imposter) · [Live](https://who-is-the-imposter-blush.vercel.app) |
-| **ABYSS INC.** | 3D environmental strategy game with single-player narrative and two-player online cooperative mode (Operations Director + Marine Scientist). Real-time sync via Supabase Realtime. | `Three.js` `Vite` `TypeScript` `Supabase Realtime` | [Repo](https://github.com/VivekRay19/abyss-inc) · [Live](https://abyss-inc.vercel.app) |
-| **Island Haat (Cultural Islands)** | Peaceful tile-building game inspired by the traditional Indian haat. 2.5D isometric placement (Phaser 3), cultural connect engine, 2D top-down event mini-games (fire/festival), emergent island identity. | `Phaser 3.88` `TypeScript 5.7` `Vite 6.2` `Web Audio API` `Procedural Canvas` | [Repo](https://github.com/VivekRay19/islandhaat) · [Live](https://islandhaat.vercel.app) |
+### Project Gallery
+
+<div align="center">
+
+| Project | Preview | Description | Stack | Links |
+|:---:|:---:|:---|:---|:---|
+| **VibeSync** | <img src="https://opengraph.githubassets.com/1/VivekRay19/VibeSync" width="200" alt="VibeSync preview" /> | Real-time collaborative music listening. Synchronized playback via SSE, drift-corrected audio engine, multi-provider catalog (Audius, YouTube, Verome), HMAC-SHA256 signed sessions, shared democratic queue, synced lyrics. | `Next.js 14` `React 18` `TypeScript` `Neon PostgreSQL` `SSE` `Tailwind` | [Repo](https://github.com/VivekRay19/VibeSync) • [Live](https://vibe-sync-hazel.vercel.app) |
+| **Displacement Explorer** | <img src="https://opengraph.githubassets.com/1/VivekRay19/displacement-explorer" width="200" alt="Displacement Explorer preview" /> | Independent academic data visualization platform for forced displacement research. UNHCR API v0 integration, source traceability with APA citations, 3D globe, multi-source crosswalks, exports (Excel/Word/CSV). Not an official UNHCR product. | `Next.js 14` `TypeScript` `ECharts` `Three.js` `Fuse.js` `Tailwind` | [Repo](https://github.com/VivekRay19/displacement-explorer) • [Live](https://displacement-explorer.vercel.app) |
+| **Who Is The Imposter?** | <img src="https://raw.githubusercontent.com/VivekRay19/who-is-the-imposter/main/public/images/animals/tiger.jpg" width="200" alt="Who Is The Imposter preview" /> | Offline-first pass-the-phone party game. 520+ words across 13 categories, natural balanced clue engine, multi-impostor support, persistent scoring, procedural Web Audio sound synthesis. | `React 18` `Vite` `TypeScript` `Tailwind` `Canvas Confetti` `Web Audio API` | [Repo](https://github.com/VivekRay19/who-is-the-imposter) • [Live](https://who-is-the-imposter-blush.vercel.app) |
+| **ABYSS INC.** | <img src="https://raw.githubusercontent.com/VivekRay19/abyss-inc/main/Underwater%20Drilling%20Expedition.png" width="200" alt="ABYSS INC preview" /> | 3D environmental strategy game with single-player narrative and two-player online cooperative mode (Operations Director + Marine Scientist). Real-time sync via Supabase Realtime. | `Three.js` `Vite` `TypeScript` `Supabase Realtime` | [Repo](https://github.com/VivekRay19/abyss-inc) • [Live](https://abyss-inc.vercel.app) |
+| **Island Haat** | <img src="https://raw.githubusercontent.com/VivekRay19/islandhaat/main/public/assets/intro_background.jpg" width="200" alt="Island Haat preview" /> | Peaceful tile-building game inspired by the traditional Indian haat. 2.5D isometric placement (Phaser 3), cultural connect engine, 2D top-down event mini-games (fire/festival), emergent island identity. | `Phaser 3.88` `TypeScript 5.7` `Vite 6.2` `Web Audio API` `Procedural Canvas` | [Repo](https://github.com/VivekRay19/islandhaat) • [Live](https://islandhaat.vercel.app) |
+
+</div>
 
 ---
 
@@ -82,16 +113,35 @@ An application-aware, system-wide workload distribution platform that turns netw
 
 ## GitHub Achievements
 
-![Quickdraw](https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png) **Quickdraw** — Opened a pull request within 5 minutes of a repository's creation.
+<p align="center">
+  <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" alt="Quickdraw" width="48" height="48" />
+  <br>
+  <strong>Quickdraw</strong> — Opened a pull request within 5 minutes of a repository's creation.
+</p>
 
 ---
 
 ## Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vivekray2006)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:vivekray2519@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/VivekRay19)
+<p align="center">
+  <a href="https://www.linkedin.com/in/vivekray2006">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:vivekray2519@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/VivekRay19">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
 ---
 
-*Pune, India · Computer Science Student · [github.com/VivekRay19](https://github.com/VivekRay19)*
+<!-- FOOTER: Animated Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=c49102,0f3460,16213e,1a1a2e&height=120&section=footer&animation=fadeIn" alt="Footer" width="100%">
+</p>
+
+<p align="center">
+  <em>Pune, India · Computer Science × Design · FLAME University · <a href="https://github.com/VivekRay19">github.com/VivekRay19</a></em>
+</p>

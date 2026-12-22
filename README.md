@@ -1,11 +1,11 @@
-<!-- HEADER: Animated Name Banner -->
+<!-- HEADER: Animated Name Banner (local GIF) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1a1a2e,16213e,0f3460,c49102&height=260&section=header&text=Vivek%20Ray&fontSize=80&animation=fadeIn&fontAlignY=38&fontColor=ffffff&desc=Computer%20Science%20%C3%97%20Design%20|%20Systems%20%26%20Distributed%20Computing%20|%20Creative%20Developer&descAlignY=62&descSize=22&descColor=f0f0f0" alt="Vivek Ray — Computer Science × Design" width="100%">
+  <img src="assets/profile-hero.gif" alt="Vivek Ray — Computer Science × Design | Systems & Distributed Computing | Creative Developer" width="100%">
 </p>
 
-<!-- TYPING ANIMATION -->
+<!-- TYPING ANIMATION (local GIF) -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3500&pause=1000&color=C49102&center=true&vCenter=true&width=720&lines=Computer+Science+%C3%97+Design+Student;Systems-Focused+Developer;Distributed+Computing+Enthusiast;Full-Stack+Developer;UI%2FUX+%26+Interaction+Design;Creative+Technologist" alt="Typing animation" width="100%">
+  <img src="assets/profile-typing.gif" alt="Computer Science × Design Student | Systems-Focused Developer | Distributed Computing Enthusiast | Full-Stack Developer | UI/UX & Interaction Design | Creative Technologist" width="100%">
 </p>
 
 ---
@@ -137,9 +137,9 @@ An application-aware, system-wide workload distribution platform that turns netw
 
 ---
 
-<!-- FOOTER: Animated Divider -->
+<!-- FOOTER: Animated Divider (local GIF) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=c49102,0f3460,16213e,1a1a2e&height=120&section=footer&animation=fadeIn" alt="Footer" width="100%">
+  <img src="assets/profile-footer.gif" alt="Footer divider" width="100%">
 </p>
 
 <p align="center">

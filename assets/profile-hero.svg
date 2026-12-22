@@ -58,288 +58,255 @@
       <feComposite in="blur" in2="SourceGraphic" operator="over"/>
     </filter>
 
-    <!-- Streamline path definitions -->
-    <path id="stream1" d="M -100,135
-      C 150,80 300,180 450,130
-      C 550,100 650,160 800,135
-      C 900,115 1000,150 1150,130
-      C 1250,115 1350,125 1400,130" fill="none"/>
+    <!-- Streamline path definitions - MOVED AWAY FROM TEXT ZONE (y=85-180) -->
+    <!-- Upper stream - above name -->
+    <path id="streamUpper" d="M -100,40
+      C 200,20 400,60 600,45
+      C 800,30 1000,55 1200,40
+      C 1400,25 1500,35 1600,40" fill="none"/>
 
-    <path id="stream2" d="M -100,155
-      C 180,200 330,110 500,160
-      C 620,190 740,125 880,165
-      C 980,190 1080,140 1250,160
-      C 1350,170 1420,155 1500,155" fill="none"/>
+    <!-- Lower stream - below descriptor -->
+    <path id="streamLower" d="M -100,230
+      C 200,250 400,210 600,225
+      C 800,240 1000,215 1200,230
+      C 1400,245 1500,235 1600,230" fill="none"/>
 
-    <path id="stream3" d="M -100,115
-      C 120,170 280,90 420,125
-      C 520,150 600,100 720,125
-      C 820,145 900,110 1000,120
-      C 1100,130 1220,115 1350,118" fill="none"/>
+    <!-- Side accent streams - left and right edges -->
+    <path id="streamLeft" d="M 60,0
+      C 80,90 50,180 70,270" fill="none"/>
+    <path id="streamRight" d="M 1140,0
+      C 1120,90 1150,180 1130,270" fill="none"/>
 
-    <path id="stream4" d="M -100,180
-      C 160,130 320,190 480,155
-      C 580,130 680,185 820,155
-      C 920,130 1020,175 1180,155
-      C 1280,140 1380,155 1450,150" fill="none"/>
+    <!-- Particle paths -->
+    <path id="particlePathUpper" d="M -100,40
+      C 200,20 400,60 600,45
+      C 800,30 1000,55 1200,40
+      C 1400,25 1500,35 1600,40" fill="none"/>
 
-    <!-- Particle paths - following the streams -->
-    <path id="particlePath1" d="M -100,135
-      C 150,80 300,180 450,130
-      C 550,100 650,160 800,135
-      C 900,115 1000,150 1150,130
-      C 1250,115 1350,125 1400,130" fill="none"/>
+    <path id="particlePathLower" d="M -100,230
+      C 200,250 400,210 600,225
+      C 800,240 1000,215 1200,230
+      C 1400,245 1500,235 1600,230" fill="none"/>
 
-    <path id="particlePath2" d="M -100,155
-      C 180,200 330,110 500,160
-      C 620,190 740,125 880,165
-      C 980,190 1080,140 1250,160
-      C 1350,170 1420,155 1500,155" fill="none"/>
+    <path id="particlePathLeft" d="M 60,0
+      C 80,90 50,180 70,270" fill="none"/>
 
-    <path id="particlePath3" d="M -100,115
-      C 120,170 280,90 420,125
-      C 520,150 600,100 720,125
-      C 820,145 900,110 1000,120
-      C 1100,130 1220,115 1350,118" fill="none"/>
+    <path id="particlePathRight" d="M 1140,0
+      C 1120,90 1150,180 1130,270" fill="none"/>
   </defs>
 
   <!-- Background -->
   <rect x="0" y="0" width="1200" height="270" fill="url(#bgGradient)"/>
 
-  <!-- Subtle atmospheric layers -->
-  <ellipse cx="200" cy="135" rx="300" ry="180" fill="#252044" opacity="0.15">
-    <animate attributeName="cx" values="200;400;200" dur="30s" repeatCount="indefinite"/>
-    <animate attributeName="rx" values="300;250;300" dur="30s" repeatCount="indefinite"/>
+  <!-- Subtle atmospheric layers - kept away from text center -->
+  <ellipse cx="200" cy="60" rx="250" ry="120" fill="#252044" opacity="0.12">
+    <animate attributeName="cx" values="200;350;200" dur="30s" repeatCount="indefinite"/>
+    <animate attributeName="rx" values="250;200;250" dur="30s" repeatCount="indefinite"/>
   </ellipse>
-  <ellipse cx="1000" cy="135" rx="280" ry="160" fill="#A78BFA" opacity="0.08">
-    <animate attributeName="cx" values="1000;800;1000" dur="35s" repeatCount="indefinite"/>
-    <animate attributeName="ry" values="160;200;160" dur="35s" repeatCount="indefinite"/>
+  <ellipse cx="1000" cy="210" rx="250" ry="120" fill="#A78BFA" opacity="0.06">
+    <animate attributeName="cx" values="1000;850;1000" dur="35s" repeatCount="indefinite"/>
+    <animate attributeName="ry" values="120;160;120" dur="35s" repeatCount="indefinite"/>
   </ellipse>
 
-  <!-- Streamline artwork group -->
+  <!-- Streamline artwork group - REPOSITIONED AWAY FROM TYPOGRAPHY ZONE -->
   <g filter="url(#softGlow)">
-    <!-- Stream 1 - Gold primary -->
-    <path d="M -100,135
-      C 150,80 300,180 450,130
-      C 550,100 650,160 800,135
-      C 900,115 1000,150 1150,130
-      C 1250,115 1350,125 1400,130"
-      stroke="url(#goldGradient)" stroke-width="1.8" fill="none" stroke-linecap="round">
-      <animate attributeName="stroke-dashoffset" values="0;-2000" dur="12s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.85;0.55;0.85" dur="6s" repeatCount="indefinite"/>
-    </path>
-
-    <!-- Stream 2 - Lavender -->
-    <path d="M -100,155
-      C 180,200 330,110 500,160
-      C 620,190 740,125 880,165
-      C 980,190 1080,140 1250,160
-      C 1350,170 1420,155 1500,155"
-      stroke="url(#lavenderGradient)" stroke-width="1.3" fill="none" stroke-linecap="round">
-      <animate attributeName="stroke-dashoffset" values="0;2500" dur="15s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.7;0.4;0.7" dur="8s" repeatCount="indefinite"/>
-    </path>
-
-    <!-- Stream 3 - Cyan accent -->
-    <path d="M -100,115
-      C 120,170 280,90 420,125
-      C 520,150 600,100 720,125
-      C 820,145 900,110 1000,120
-      C 1100,130 1220,115 1350,118"
-      stroke="url(#cyanGradient)" stroke-width="1.0" fill="none" stroke-linecap="round">
+    <!-- Upper stream - gold primary (above name) -->
+    <path d="M -100,40
+      C 200,20 400,60 600,45
+      C 800,30 1000,55 1200,40
+      C 1400,25 1500,35 1600,40"
+      stroke="url(#goldGradient)" stroke-width="1.6" fill="none" stroke-linecap="round">
       <animate attributeName="stroke-dashoffset" values="0;-1800" dur="10s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.6;0.3;0.6" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;0.45;0.75" dur="5s" repeatCount="indefinite"/>
     </path>
 
-    <!-- Stream 4 - Gold secondary (thinner) -->
-    <path d="M -100,180
-      C 160,130 320,190 480,155
-      C 580,130 680,185 820,155
-      C 920,130 1020,175 1180,155
-      C 1280,140 1380,155 1450,150"
-      stroke="url(#goldGradient)" stroke-width="0.8" fill="none" stroke-linecap="round" stroke-dasharray="15,25">
-      <animate attributeName="stroke-dashoffset" values="0;3000" dur="18s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.45;0.25;0.45" dur="9s" repeatCount="indefinite"/>
+    <!-- Lower stream - lavender (below descriptor) -->
+    <path d="M -100,230
+      C 200,250 400,210 600,225
+      C 800,240 1000,215 1200,230
+      C 1400,245 1500,235 1600,230"
+      stroke="url(#lavenderGradient)" stroke-width="1.4" fill="none" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" values="0;2200" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.65;0.35;0.65" dur="7s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Side accent streams - cyan (left and right edges) -->
+    <path d="M 60,0
+      C 80,90 50,180 70,270"
+      stroke="url(#cyanGradient)" stroke-width="1.0" fill="none" stroke-linecap="round" opacity="0.45">
+      <animate attributeName="stroke-dashoffset" values="0;-800" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.45;0.2;0.45" dur="4s" repeatCount="indefinite"/>
+    </path>
+
+    <path d="M 1140,0
+      C 1120,90 1150,180 1130,270"
+      stroke="url(#cyanGradient)" stroke-width="1.0" fill="none" stroke-linecap="round" opacity="0.45">
+      <animate attributeName="stroke-dashoffset" values="0;800" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.45;0.2;0.45" dur="4s" repeatCount="indefinite"/>
     </path>
   </g>
 
-  <!-- Particles travelling along streams -->
+  <!-- Particles travelling along streams - MINIMAL, AWAY FROM TEXT -->
   <g filter="url(#particleGlow)">
-    <!-- Particles on stream 1 (gold) -->
-    <circle r="2.5" fill="#E8C56D" opacity="0.95">
-      <animateMotion dur="12s" repeatCount="indefinite" rotate="auto">
-        <mpath href="#particlePath1"/>
+    <!-- Particles on upper stream (gold) - sparse -->
+    <circle r="2.0" fill="#E8C56D" opacity="0.85">
+      <animateMotion dur="10s" repeatCount="indefinite" rotate="auto" begin="0s">
+        <mpath href="#particlePathUpper"/>
       </animateMotion>
-      <animate attributeName="r" values="2.5;3.5;2.5" dur="0.8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.95;0.6;0.95" dur="0.8s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.0;3.0;2.0" dur="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.85;0.5;0.85" dur="1.2s" repeatCount="indefinite"/>
     </circle>
-    <circle r="2" fill="#F0D8A0" opacity="0.85">
-      <animateMotion dur="12s" repeatCount="indefinite" rotate="auto" begin="2s">
-        <mpath href="#particlePath1"/>
-      </animateMotion>
-      <animate attributeName="r" values="2;3;2" dur="1s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.85;0.4;0.85" dur="1s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="1.8" fill="#D9AD36" opacity="0.8">
-      <animateMotion dur="12s" repeatCount="indefinite" rotate="auto" begin="4s">
-        <mpath href="#particlePath1"/>
-      </animateMotion>
-      <animate attributeName="r" values="1.8;2.8;1.8" dur="1.2s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="1.5" fill="#E8C56D" opacity="0.75">
-      <animateMotion dur="12s" repeatCount="indefinite" rotate="auto" begin="6s">
-        <mpath href="#particlePath1"/>
+    <circle r="1.8" fill="#F0D8A0" opacity="0.75">
+      <animateMotion dur="10s" repeatCount="indefinite" rotate="auto" begin="3s">
+        <mpath href="#particlePathUpper"/>
       </animateMotion>
     </circle>
-    <circle r="2.2" fill="#F0D8A0" opacity="0.8">
-      <animateMotion dur="12s" repeatCount="indefinite" rotate="auto" begin="8s">
-        <mpath href="#particlePath1"/>
-      </animateMotion>
-    </circle>
-    <circle r="1.7" fill="#D9AD36" opacity="0.7">
-      <animateMotion dur="12s" repeatCount="indefinite" rotate="auto" begin="10s">
-        <mpath href="#particlePath1"/>
+    <circle r="1.6" fill="#D9AD36" opacity="0.7">
+      <animateMotion dur="10s" repeatCount="indefinite" rotate="auto" begin="6s">
+        <mpath href="#particlePathUpper"/>
       </animateMotion>
     </circle>
 
-    <!-- Particles on stream 2 (lavender) -->
-    <circle r="2.2" fill="#C4B5FD" opacity="0.85">
-      <animateMotion dur="15s" repeatCount="indefinite" rotate="auto" begin="1s">
-        <mpath href="#particlePath2"/>
+    <!-- Particles on lower stream (lavender) - sparse -->
+    <circle r="1.8" fill="#C4B5FD" opacity="0.8">
+      <animateMotion dur="14s" repeatCount="indefinite" rotate="auto" begin="1s">
+        <mpath href="#particlePathLower"/>
       </animateMotion>
-      <animate attributeName="r" values="2.2;3.2;2.2" dur="1s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="1.8" fill="#A78BFA" opacity="0.75">
-      <animateMotion dur="15s" repeatCount="indefinite" rotate="auto" begin="4s">
-        <mpath href="#particlePath2"/>
-      </animateMotion>
-    </circle>
-    <circle r="2" fill="#C4B5FD" opacity="0.8">
-      <animateMotion dur="15s" repeatCount="indefinite" rotate="auto" begin="7s">
-        <mpath href="#particlePath2"/>
-      </animateMotion>
+      <animate attributeName="r" values="1.8;2.8;1.8" dur="1.5s" repeatCount="indefinite"/>
     </circle>
     <circle r="1.6" fill="#A78BFA" opacity="0.7">
-      <animateMotion dur="15s" repeatCount="indefinite" rotate="auto" begin="10s">
-        <mpath href="#particlePath2"/>
+      <animateMotion dur="14s" repeatCount="indefinite" rotate="auto" begin="5s">
+        <mpath href="#particlePathLower"/>
+      </animateMotion>
+    </circle>
+    <circle r="1.7" fill="#C4B5FD" opacity="0.75">
+      <animateMotion dur="14s" repeatCount="indefinite" rotate="auto" begin="9s">
+        <mpath href="#particlePathLower"/>
       </animateMotion>
     </circle>
 
-    <!-- Particles on stream 3 (cyan) -->
-    <circle r="1.8" fill="#A5F3FC" opacity="0.8">
-      <animateMotion dur="10s" repeatCount="indefinite" rotate="auto" begin="0.5s">
-        <mpath href="#particlePath3"/>
-      </animateMotion>
-      <animate attributeName="r" values="1.8;2.8;1.8" dur="0.9s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="1.5" fill="#75DCE8" opacity="0.7">
-      <animateMotion dur="10s" repeatCount="indefinite" rotate="auto" begin="3.5s">
-        <mpath href="#particlePath3"/>
+    <!-- Particles on side streams (cyan) - very sparse -->
+    <circle r="1.3" fill="#A5F3FC" opacity="0.65">
+      <animateMotion dur="8s" repeatCount="indefinite" rotate="auto" begin="0.5s">
+        <mpath href="#particlePathLeft"/>
       </animateMotion>
     </circle>
-    <circle r="1.9" fill="#A5F3FC" opacity="0.75">
-      <animateMotion dur="10s" repeatCount="indefinite" rotate="auto" begin="6.5s">
-        <mpath href="#particlePath3"/>
+    <circle r="1.2" fill="#75DCE8" opacity="0.55">
+      <animateMotion dur="8s" repeatCount="indefinite" rotate="auto" begin="3s">
+        <mpath href="#particlePathRight"/>
       </animateMotion>
     </circle>
   </g>
 
-  <!-- Subtle intersection glow points where streams cross -->
-  <g opacity="0.5">
-    <circle cx="450" cy="130" r="8" fill="#D9AD36">
-      <animate attributeName="r" values="8;14;8" dur="3s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.3;0.7;0.3" dur="3s" repeatCount="indefinite"/>
+  <!-- Subtle intersection glow points - ONLY at stream edges, not center -->
+  <g opacity="0.35">
+    <circle cx="200" cy="40" r="5" fill="#D9AD36">
+      <animate attributeName="r" values="5;9;5" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.5;0.2" dur="3s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="800" cy="135" r="6" fill="#A78BFA">
-      <animate attributeName="r" values="6;12;6" dur="4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.25;0.6;0.25" dur="4s" repeatCount="indefinite"/>
+    <circle cx="600" cy="45" r="4" fill="#A78BFA">
+      <animate attributeName="r" values="4;8;4" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.45;0.15" dur="4s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="1150" cy="130" r="7" fill="#75DCE8">
-      <animate attributeName="r" values="7;13;7" dur="3.5s" repeatCount="indefinite"/>
+    <circle cx="1000" cy="40" r="5" fill="#D9AD36">
+      <animate attributeName="r" values="5;9;5" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.5;0.2" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="200" cy="230" r="4" fill="#A78BFA">
+      <animate attributeName="r" values="4;8;4" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.45;0.15" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="225" r="5" fill="#D9AD36">
+      <animate attributeName="r" values="5;10;5" dur="3.5s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.2;0.55;0.2" dur="3.5s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="500" cy="160" r="5" fill="#A78BFA">
-      <animate attributeName="r" values="5;11;5" dur="3.8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.2;0.5;0.2" dur="3.8s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="880" cy="165" r="6" fill="#D9AD36">
-      <animate attributeName="r" values="6;12;6" dur="4.2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.25;0.65;0.25" dur="4.2s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="420" cy="125" r="5" fill="#75DCE8">
-      <animate attributeName="r" values="5;10;5" dur="3.2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.15;0.45;0.15" dur="3.2s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="720" cy="125" r="6" fill="#A78BFA">
-      <animate attributeName="r" values="6;11;6" dur="3.6s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.2;0.5;0.2" dur="3.6s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="1000" cy="120" r="5" fill="#D9AD36">
-      <animate attributeName="r" values="5;10;5" dur="3.4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.2;0.5;0.2" dur="3.4s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="480" cy="155" r="5" fill="#A78BFA">
-      <animate attributeName="r" values="5;11;5" dur="4.1s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.2;0.5;0.2" dur="4.1s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="820" cy="155" r="6" fill="#75DCE8">
-      <animate attributeName="r" values="6;12;6" dur="3.9s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.2;0.55;0.2" dur="3.9s" repeatCount="indefinite"/>
+    <circle cx="1000" cy="230" r="4" fill="#A78BFA">
+      <animate attributeName="r" values="4;8;4" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.5;0.15" dur="4.2s" repeatCount="indefinite"/>
     </circle>
   </g>
 
-  <!-- Typography layer -->
+  <!-- CLEAR TYPOGRAPHY ZONE - semi-transparent dark backdrop for readability -->
+  <rect x="250" y="70" width="700" height="130" fill="#0B0D19" opacity="0.55" rx="8"/>
+
+  <!-- Typography layer - PROPER HIERARCHY AND SPACING -->
   <g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
-    <!-- Name: Vivek Ray -->
-    <text x="600" y="80" font-size="56" font-weight="600" fill="#F4F1FA" letter-spacing="1.5" opacity="0">
+    <!-- Name: Vivek Ray - DOMINANT -->
+    <text x="600" y="92" font-size="58" font-weight="600" fill="#F4F1FA" letter-spacing="1.5" opacity="0">
       <animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze" begin="0.3s"/>
-      <animate attributeName="y" values="100;80" dur="1s" fill="freeze" begin="0.3s" calcMode="spline" keySplines="0.25 0.46 0.45 0.94"/>
+      <animate attributeName="y" values="110;92" dur="1s" fill="freeze" begin="0.3s" calcMode="spline" keySplines="0.25 0.46 0.45 0.94"/>
       Vivek Ray
     </text>
 
-    <!-- Identity: COMPUTER SCIENCE x DESIGN -->
-    <text x="600" y="122" font-size="18" font-weight="500" fill="#D9AD36" letter-spacing="3" text-transform="uppercase" opacity="0">
+    <!-- Identity: COMPUTER SCIENCE × DESIGN - CLEAR AND READABLE -->
+    <text x="600" y="138" font-size="19" font-weight="500" fill="#D9AD36" letter-spacing="3" text-transform="uppercase" opacity="0">
       <animate attributeName="opacity" values="0;1" dur="1s" fill="freeze" begin="0.9s"/>
-      COMPUTER SCIENCE \u00D7 DESIGN
+      COMPUTER SCIENCE × DESIGN
     </text>
 
-    <!-- Rotating descriptors -->
-    <g font-size="16" font-weight="400" fill="#A5F3FC" letter-spacing="1" opacity="0">
-      <animate attributeName="opacity" values="0;1" dur="1s" fill="freeze" begin="1.5s"/>
-      
-      <!-- Distributed Computing -->
-      <text x="600" y="154" opacity="0">
+    <!-- Rotating descriptors - SINGLE VISIBLE AT A TIME, 16s MASTER TIMELINE -->
+    <!-- Each slot = 3.2s = 0.2 of 16s cycle
+         Slot 1 (0.0-0.2): Distributed Computing
+         Slot 2 (0.2-0.4): Systems Engineering
+         Slot 3 (0.4-0.6): Full-Stack Development
+         Slot 4 (0.6-0.8): UI/UX &amp; Interaction Design
+         Slot 5 (0.8-1.0): Creative Technology
+         
+         Within each 3.2s slot:
+         - 0.0-0.2s: invisible (0.0125 of cycle)
+         - 0.2-0.45s: fade in (0.015625 of cycle)
+         - 0.45-2.95s: visible (0.15625 of cycle)
+         - 2.95-3.2s: fade out (0.015625 of cycle)
+    -->
+    <g font-size="17" font-weight="400" fill="#A5F3FC" letter-spacing="1">
+      <!-- 1. Distributed Computing (0.0s - 3.2s) -->
+      <text x="600" y="178" opacity="0">
         Distributed Computing
-        <animate attributeName="opacity" values="0;1;1;0" dur="16s" repeatCount="indefinite" begin="0s" calcMode="discrete" keyTimes="0;0.125;0.875;1"/>
+        <animate attributeName="opacity" 
+                 values="0;0;1;1;0" 
+                 keyTimes="0;0.0125;0.028125;0.184375;0.2" 
+                 dur="16s" repeatCount="indefinite" begin="0s"/>
       </text>
 
-      <!-- Systems Engineering -->
-      <text x="600" y="154" opacity="0">
+      <!-- 2. Systems Engineering (3.2s - 6.4s) -->
+      <text x="600" y="178" opacity="0">
         Systems Engineering
-        <animate attributeName="opacity" values="0;1;1;0" dur="16s" repeatCount="indefinite" begin="3.2s" calcMode="discrete" keyTimes="0;0.125;0.875;1"/>
+        <animate attributeName="opacity" 
+                 values="0;0;1;1;0" 
+                 keyTimes="0.2;0.2125;0.228125;0.384375;0.4" 
+                 dur="16s" repeatCount="indefinite" begin="0s"/>
       </text>
 
-      <!-- Full-Stack Development -->
-      <text x="600" y="154" opacity="0">
+      <!-- 3. Full-Stack Development (6.4s - 9.6s) -->
+      <text x="600" y="178" opacity="0">
         Full-Stack Development
-        <animate attributeName="opacity" values="0;1;1;0" dur="16s" repeatCount="indefinite" begin="6.4s" calcMode="discrete" keyTimes="0;0.125;0.875;1"/>
+        <animate attributeName="opacity" 
+                 values="0;0;1;1;0" 
+                 keyTimes="0.4;0.4125;0.428125;0.584375;0.6" 
+                 dur="16s" repeatCount="indefinite" begin="0s"/>
       </text>
 
-      <!-- UI/UX &amp; Interaction Design -->
-      <text x="600" y="154" opacity="0">
+      <!-- 4. UI/UX &amp; Interaction Design (9.6s - 12.8s) -->
+      <text x="600" y="178" opacity="0">
         UI/UX &amp; Interaction Design
-        <animate attributeName="opacity" values="0;1;1;0" dur="16s" repeatCount="indefinite" begin="9.6s" calcMode="discrete" keyTimes="0;0.125;0.875;1"/>
+        <animate attributeName="opacity" 
+                 values="0;0;1;1;0" 
+                 keyTimes="0.6;0.6125;0.628125;0.784375;0.8" 
+                 dur="16s" repeatCount="indefinite" begin="0s"/>
       </text>
 
-      <!-- Creative Technology -->
-      <text x="600" y="154" opacity="0">
+      <!-- 5. Creative Technology (12.8s - 16.0s) -->
+      <text x="600" y="178" opacity="0">
         Creative Technology
-        <animate attributeName="opacity" values="0;1;1;0" dur="16s" repeatCount="indefinite" begin="12.8s" calcMode="discrete" keyTimes="0;0.125;0.875;1"/>
+        <animate attributeName="opacity" 
+                 values="0;0;1;1;0" 
+                 keyTimes="0.8;0.8125;0.828125;0.984375;1" 
+                 dur="16s" repeatCount="indefinite" begin="0s"/>
       </text>
     </g>
 
-    <!-- Subtle accent line below text -->
-    <line x1="480" y1="178" x2="720" y2="178" stroke="#D9AD36" stroke-width="1.5" opacity="0.6">
+    <!-- Subtle accent line below descriptor -->
+    <line x1="480" y1="200" x2="720" y2="200" stroke="#D9AD36" stroke-width="1.2" opacity="0.5">
       <animate attributeName="stroke-dashoffset" values="240;-240" dur="4s" repeatCount="indefinite"/>
       <animate attributeName="stroke-dasharray" values="120,120" dur="4s" repeatCount="indefinite"/>
     </line>

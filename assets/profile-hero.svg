@@ -231,15 +231,15 @@
 
   <!-- Typography layer - PROPER HIERARCHY AND SPACING -->
   <g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
-    <!-- Name: Vivek Ray - DOMINANT -->
-    <text x="600" y="92" font-size="58" font-weight="600" fill="#F4F1FA" letter-spacing="1.5" opacity="0">
+    <!-- Name: Vivek Ray - DOMINANT (positioned inside central panel) -->
+    <text x="600" y="105" font-size="58" font-weight="600" fill="#F4F1FA" letter-spacing="1.5" opacity="0">
       <animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze" begin="0.3s"/>
-      <animate attributeName="y" values="110;92" dur="1s" fill="freeze" begin="0.3s" calcMode="spline" keySplines="0.25 0.46 0.45 0.94"/>
+      <animate attributeName="y" values="120;105" dur="1s" fill="freeze" begin="0.3s" calcMode="spline" keySplines="0.25 0.46 0.45 0.94"/>
       Vivek Ray
     </text>
 
-    <!-- Identity: COMPUTER SCIENCE × DESIGN - CLEAR AND READABLE -->
-    <text x="600" y="138" font-size="19" font-weight="500" fill="#D9AD36" letter-spacing="3" text-transform="uppercase" opacity="0">
+    <!-- Identity: COMPUTER SCIENCE × DESIGN - CLEAR AND READABLE (inside panel) -->
+    <text x="600" y="145" font-size="19" font-weight="500" fill="#D9AD36" letter-spacing="3" text-transform="uppercase" opacity="0">
       <animate attributeName="opacity" values="0;1" dur="1s" fill="freeze" begin="0.9s"/>
       COMPUTER SCIENCE × DESIGN
     </text>

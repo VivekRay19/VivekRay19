@@ -1,6 +1,6 @@
 # Vivek Ray
 
-**Systems Engineer · Distributed Computing · Full-Stack Developer**
+**Systems-Focused Developer · Distributed Computing · Full-Stack Development**
 
 Building reliable software that operates close to the metal and scales across networks.
 
@@ -8,28 +8,26 @@ Building reliable software that operates close to the metal and scales across ne
 
 ## About Me
 
-I'm a Computer Science student from Pune, India, focused on systems programming, distributed computing, and full-stack web development. My work spans from low-level systems (Y86 assembly, socket networking, OS internals) to production-grade distributed platforms (NEURON) and real-time collaborative applications (VibeSync).
-
-I believe understanding the machine—memory management, scheduling, network protocols—makes you a better engineer at every layer above it.
+Computer Science student from Pune, India. I work across the stack—from low-level systems (Y86 assembly, socket networking, OS internals) to distributed platforms (NEURON) and real-time collaborative applications (VibeSync). My focus is on understanding how software actually executes on hardware, and applying that knowledge to build practical, complete products.
 
 ---
 
 ## Technical Skills
 
 ### Systems & Languages
-`Go` `C` `C++` `Rust` `Python` `TypeScript` `JavaScript` `Assembly (Y86)`
+`Go` `C` `Rust (foundation)` `Python` `TypeScript` `JavaScript` `Assembly (Y86)`
 
 ### Distributed Systems & Networking
 `gRPC` `Protocol Buffers` `WebSockets` `Server-Sent Events` `TCP/IP` `mDNS/DNS-SD` `TLS/mTLS`
 
 ### Databases & Storage
-`SQLite` `PostgreSQL` `Neon Serverless` `Supabase` `Content-Addressed Storage (SHA-256)`
+`SQLite` `PostgreSQL (Neon Serverless)` `Supabase` `Content-Addressed Storage (SHA-256)`
 
 ### Frontend & Web
 `React 18` `Next.js 14 (App Router)` `Tailwind CSS` `Phaser 3` `Three.js` `ECharts` `Vite` `Wails v2`
 
 ### Infrastructure & Tooling
-`Linux` `Git` `GitHub Actions` `Vercel` `Docker` `PowerShell` `Make` `zerolog` `Vitest`
+`Linux` `Git` `GitHub Actions` `Vercel` `PowerShell` `zerolog` `Vitest`
 
 ### Domains
 Distributed Computing · Workload Orchestration · Fault Tolerance · Real-time Collaboration · Data Visualization · Game Development
@@ -43,14 +41,32 @@ Distributed Computing · Workload Orchestration · Fault Tolerance · Real-time 
 
 An application-aware, system-wide workload distribution platform that turns networked machines into a unified compute cluster. Workers dynamically pull tasks; leases provide fault tolerance with checkpoint/resume; a public Adapter SDK enables integration with Blender, FFmpeg, Python, and custom workloads.
 
-**Key achievements:** 18 completed milestones covering scheduler (fair-share, priority aging), fault tolerance (lease fencing, partition handling), security (mTLS enrollment, RBAC, audit logging), cluster management (mDNS, process lifecycle), and a native Windows desktop app (Wails v2). Polyglot runtime (Go/Rust/Python) in progress (M23).
+**Milestone Status (as of Dec 2026):**
+- **20 completed milestones** (M1–M5, M7–M14, M16–M22)
+- **M6 & M15 partial** — Implementation complete; physical multi-machine LAN validation pending
+- **M23 in progress** — Polyglot runtime (Go/Rust/Python): Foundation + Phases 2–4 + 6–8.5 complete. Rust runtime requires Cargo to build; not tested with real binary. Physical multi-machine validation not performed.
+- **M24 planned** — Zero-CLI desktop experience
+
+**Key Implemented Capabilities:**
+- Worker-pull task scheduling with fair-share, priority aging, resource-aware matching
+- Lease-based fault tolerance with fencing, heartbeat renewal, checkpoint/resume (Monte Carlo Pi)
+- TLS/mTLS for all remote communication, mTLS worker enrollment, dashboard auth/RBAC, audit logging
+- Adapter SDK with Blender (frame/tile rendering), FFmpeg (transcode/segment/concat), Python AI inference
+- Native Windows desktop app (Wails v2, React 18, NSIS installer)
+
+**Honest Limitations:**
+- Mandelbrot checkpointing not implemented
+- Race detector unavailable on Windows (no 64-bit GCC); race verification not claimed
+- Physical LAN validation not executed (requires 4 laptops)
+- Adapter execution compiled into binaries; dynamic plugin loading not implemented
+- System tray, Windows auto-start, native notifications, update checker — configuration exists; implementation pending
 
 ---
 
 | Project | Description | Stack | Links |
 |---------|-------------|-------|-------|
-| **VibeSync** | Production-grade real-time collaborative music listening. Synchronized playback across devices via SSE, drift-corrected audio engine, multi-provider catalog (Audius, YouTube, Verome), HMAC-signed sessions. | `Next.js 14` `React 18` `TypeScript` `Neon PostgreSQL` `SSE` `Tailwind` | [Repo](https://github.com/VivekRay19/VibeSync) · [Live](https://vibe-sync-hazel.vercel.app) |
-| **Displacement Explorer** | Academic data visualization platform for forced displacement research. UNHCR API integration, source traceability with APA citations, 3D globe (react-globe.gl), multi-source crosswalks, exports (Excel/Word/CSV). | `Next.js 14` `TypeScript` `ECharts` `Three.js` `Fuse.js` `Tailwind` | [Repo](https://github.com/VivekRay19/displacement-explorer) · [Live](https://displacement-explorer.vercel.app) |
+| **VibeSync** | Real-time collaborative music listening. Synchronized playback via SSE, drift-corrected audio engine, multi-provider catalog (Audius, YouTube, Verome), HMAC-SHA256 signed sessions, shared democratic queue, synced lyrics. | `Next.js 14` `React 18` `TypeScript` `Neon PostgreSQL` `SSE` `Tailwind` | [Repo](https://github.com/VivekRay19/VibeSync) · [Live](https://vibe-sync-hazel.vercel.app) |
+| **Displacement Explorer** | Independent academic data visualization platform for forced displacement research. UNHCR API v0 integration, source traceability with APA citations, 3D globe, multi-source crosswalks, exports (Excel/Word/CSV). Not an official UNHCR product. | `Next.js 14` `TypeScript` `ECharts` `Three.js` `Fuse.js` `Tailwind` | [Repo](https://github.com/VivekRay19/displacement-explorer) · [Live](https://displacement-explorer.vercel.app) |
 | **Who Is The Imposter?** | Offline-first pass-the-phone party game. 520+ words across 13 categories, natural balanced clue engine, multi-impostor support, persistent scoring, procedural Web Audio sound synthesis. | `React 18` `Vite` `TypeScript` `Tailwind` `Canvas Confetti` `Web Audio API` | [Repo](https://github.com/VivekRay19/who-is-the-imposter) · [Live](https://who-is-the-imposter-blush.vercel.app) |
 | **ABYSS INC.** | 3D environmental strategy game with single-player narrative and two-player online cooperative mode (Operations Director + Marine Scientist). Real-time sync via Supabase Realtime. | `Three.js` `Vite` `TypeScript` `Supabase Realtime` | [Repo](https://github.com/VivekRay19/abyss-inc) · [Live](https://abyss-inc.vercel.app) |
 | **Island Haat (Cultural Islands)** | Peaceful tile-building game inspired by the traditional Indian haat. 2.5D isometric placement (Phaser 3), cultural connect engine, 2D top-down event mini-games (fire/festival), emergent island identity. | `Phaser 3.88` `TypeScript 5.7` `Vite 6.2` `Web Audio API` `Procedural Canvas` | [Repo](https://github.com/VivekRay19/islandhaat) · [Live](https://islandhaat.vercel.app) |
@@ -59,9 +75,8 @@ An application-aware, system-wide workload distribution platform that turns netw
 
 ## Currently Building
 
-- **NEURON M23** — Polyglot execution runtime: Rust native runtime with JSON-lines protocol, circuit breakers, Go/Rust interoperability, telemetry persistence, and dashboard monitoring.
-- **NEURON M24** — Zero-CLI desktop experience: guided onboarding, automatic cluster formation, background service management.
-- **Distributed AI Computing** — Extending NEURON's workload runtime for model-parallel and data-parallel inference across heterogeneous workers.
+- **NEURON M23** — Polyglot execution runtime: Rust native runtime with JSON-lines protocol, circuit breakers, Go/Rust interoperability, telemetry persistence, dashboard monitoring. *Foundation and hardening phases complete; Rust binary not tested on real hardware; physical multi-machine validation pending.*
+- **NEURON M24** — Zero-CLI desktop experience: guided onboarding, secure pairing, process supervision, desktop cluster management, installer. *Planned; depends on M23 completion.*
 
 ---
 

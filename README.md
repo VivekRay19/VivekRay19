@@ -1,11 +1,6 @@
-<!-- HEADER: Animated Name Banner (local GIF) -->
+<!-- HEADER: Animated Hero Banner (local SVG) -->
 <p align="center">
-  <img src="assets/profile-hero.gif" alt="Vivek Ray — Computer Science × Design | Systems & Distributed Computing | Creative Developer" width="100%">
-</p>
-
-<!-- TYPING ANIMATION (local GIF) -->
-<p align="center">
-  <img src="assets/profile-typing.gif" alt="Computer Science × Design Student | Systems-Focused Developer | Distributed Computing Enthusiast | Full-Stack Developer | UI/UX & Interaction Design | Creative Technologist" width="100%">
+  <img src="assets/profile-hero.svg" alt="Vivek Ray — Computer Science × Design | Systems & Distributed Computing | Creative Technology" width="100%">
 </p>
 
 ---
@@ -137,9 +132,9 @@ An application-aware, system-wide workload distribution platform that turns netw
 
 ---
 
-<!-- FOOTER: Animated Divider (local GIF) -->
+<!-- FOOTER: Animated Divider (local SVG) -->
 <p align="center">
-  <img src="assets/profile-footer.gif" alt="Footer divider" width="100%">
+  <img src="assets/profile-divider.svg" alt="Footer divider — Computer Science × Design" width="100%">
 </p>
 
 <p align="center">

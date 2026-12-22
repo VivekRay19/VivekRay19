@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 40" width="100%" height="auto" preserveAspectRatio="xMidYMid meet">
+  <title>Animated footer divider — Computer Science × Design</title>
+  <desc>Elegant flowing divider lines with gold, lavender and cyan streams, continuous motion</desc>
+
+  <defs>
+    <!-- Gold gradient -->
+    <linearGradient id="divGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D9AD36" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#E8C56D" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#D9AD36" stop-opacity="0.8"/>
+      <animate attributeName="x1" values="0%;-100%;0%" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;0%;100%" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- Lavender gradient -->
+    <linearGradient id="divLavender" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#C4B5FD" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.7"/>
+      <animate attributeName="x1" values="100%;0%;100%" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;100%;0%" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- Cyan gradient -->
+    <linearGradient id="divCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#75DCE8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#A5F3FC" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#75DCE8" stop-opacity="0.55"/>
+      <animate attributeName="x1" values="0%;100%;0%" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;0%;100%" dur="10s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- Glow filter -->
+    <filter id="divGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Streamline path definitions -->
+    <path id="divPath1" d="M -100,20
+      C 200,5 400,35 600,20
+      C 800,5 1000,35 1300,20" fill="none"/>
+
+    <path id="divPath2" d="M -100,20
+      C 150,35 350,5 550,20
+      C 750,35 950,5 1150,20
+      C 1350,35 1500,20 1600,20" fill="none"/>
+
+    <path id="divPath3" d="M -100,20
+      C 250,30 450,10 650,20
+      C 850,30 1050,10 1250,20
+      C 1450,30 1600,20 1700,20" fill="none"/>
+  </defs>
+
+  <!-- Transparent background -->
+  <rect x="0" y="0" width="1200" height="40" fill="none"/>
+
+  <!-- Flowing divider lines -->
+  <g filter="url(#divGlow)">
+    <!-- Gold primary stream -->
+    <path d="M -100,20
+      C 200,5 400,35 600,20
+      C 800,5 1000,35 1300,20"
+      stroke="url(#divGold)" stroke-width="1.8" fill="none" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" values="0;-1600" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0.5;0.8" dur="4s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Lavender secondary stream -->
+    <path d="M -100,20
+      C 150,35 350,5 550,20
+      C 750,35 950,5 1150,20
+      C 1350,35 1500,20 1600,20"
+      stroke="url(#divLavender)" stroke-width="1.3" fill="none" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" values="0;2000" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.65;0.35;0.65" dur="5s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Cyan accent stream (dashed) -->
+    <path d="M -100,20
+      C 250,30 450,10 650,20
+      C 850,30 1050,10 1250,20
+      C 1450,30 1600,20 1700,20"
+      stroke="url(#divCyan)" stroke-width="0.9" fill="none" stroke-linecap="round" stroke-dasharray="8,16">
+      <animate attributeName="stroke-dashoffset" values="0;-1200" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0.25;0.5" dur="3.5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Particles travelling along divider -->
+  <g filter="url(#divGlow)">
+    <!-- Gold particles -->
+    <circle r="1.8" fill="#E8C56D" opacity="0.9">
+      <animateMotion dur="8s" repeatCount="indefinite" rotate="auto">
+        <mpath href="#divPath1"/>
+      </animateMotion>
+      <animate attributeName="r" values="1.8;2.8;1.8" dur="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="1.5" fill="#D9AD36" opacity="0.75">
+      <animateMotion dur="8s" repeatCount="indefinite" rotate="auto" begin="2s">
+        <mpath href="#divPath1"/>
+      </animateMotion>
+    </circle>
+    <circle r="1.7" fill="#F0D8A0" opacity="0.8">
+      <animateMotion dur="8s" repeatCount="indefinite" rotate="auto" begin="4s">
+        <mpath href="#divPath1"/>
+      </animateMotion>
+    </circle>
+    <circle r="1.6" fill="#E8C56D" opacity="0.7">
+      <animateMotion dur="8s" repeatCount="indefinite" rotate="auto" begin="6s">
+        <mpath href="#divPath1"/>
+      </animateMotion>
+    </circle>
+
+    <!-- Lavender particles -->
+    <circle r="1.6" fill="#C4B5FD" opacity="0.8">
+      <animateMotion dur="10s" repeatCount="indefinite" rotate="auto" begin="1s">
+        <mpath href="#divPath2"/>
+      </animateMotion>
+      <animate attributeName="r" values="1.6;2.5;1.6" dur="0.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="1.4" fill="#A78BFA" opacity="0.7">
+      <animateMotion dur="10s" repeatCount="indefinite" rotate="auto" begin="4s">
+        <mpath href="#divPath2"/>
+      </animateMotion>
+    </circle>
+    <circle r="1.5" fill="#C4B5FD" opacity="0.75">
+      <animateMotion dur="10s" repeatCount="indefinite" rotate="auto" begin="7s">
+        <mpath href="#divPath2"/>
+      </animateMotion>
+    </circle>
+
+    <!-- Cyan particles -->
+    <circle r="1.3" fill="#A5F3FC" opacity="0.7">
+      <animateMotion dur="7s" repeatCount="indefinite" rotate="auto" begin="0.5s">
+        <mpath href="#divPath3"/>
+      </animateMotion>
+    </circle>
+    <circle r="1.2" fill="#75DCE8" opacity="0.6">
+      <animateMotion dur="7s" repeatCount="indefinite" rotate="auto" begin="3s">
+        <mpath href="#divPath3"/>
+      </animateMotion>
+    </circle>
+  </g>
+
+  <!-- Subtle intersection glows -->
+  <g opacity="0.4">
+    <circle cx="600" cy="20" r="5" fill="#D9AD36">
+      <animate attributeName="r" values="5;9;5" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.6;0.2" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="550" cy="20" r="4" fill="#A78BFA">
+      <animate attributeName="r" values="4;8;4" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.5;0.15" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="650" cy="20" r="4" fill="#75DCE8">
+      <animate attributeName="r" values="4;8;4" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.45;0.15" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

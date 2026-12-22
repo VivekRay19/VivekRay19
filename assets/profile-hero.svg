@@ -231,15 +231,15 @@
 
   <!-- Typography layer - PROPER HIERARCHY AND SPACING -->
   <g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
-    <!-- Name: Vivek Ray - DOMINANT (positioned inside central panel) -->
-    <text x="600" y="105" font-size="58" font-weight="600" fill="#F4F1FA" letter-spacing="1.5" opacity="0">
+    <!-- Name: Vivek Ray - DOMINANT (vertically centered in panel) -->
+    <text x="600" y="133.5" font-size="58" font-weight="600" fill="#F4F1FA" letter-spacing="1.5" opacity="0">
       <animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze" begin="0.3s"/>
-      <animate attributeName="y" values="120;105" dur="1s" fill="freeze" begin="0.3s" calcMode="spline" keySplines="0.25 0.46 0.45 0.94"/>
+      <animate attributeName="y" values="151.5;133.5" dur="1s" fill="freeze" begin="0.3s" calcMode="spline" keySplines="0.25 0.46 0.45 0.94"/>
       Vivek Ray
     </text>
 
-    <!-- Identity: COMPUTER SCIENCE × DESIGN - CLEAR AND READABLE (inside panel) -->
-    <text x="600" y="145" font-size="19" font-weight="500" fill="#D9AD36" letter-spacing="3" text-transform="uppercase" opacity="0">
+    <!-- Identity: COMPUTER SCIENCE × DESIGN - CENTERED WITH NAME IN PANEL -->
+    <text x="600" y="173.5" font-size="19" font-weight="500" fill="#D9AD36" letter-spacing="3" text-transform="uppercase" opacity="0">
       <animate attributeName="opacity" values="0;1" dur="1s" fill="freeze" begin="0.9s"/>
       COMPUTER SCIENCE × DESIGN
     </text>
@@ -258,9 +258,11 @@
          - 0.45-2.95s: visible (0.15625 of cycle)
          - 2.95-3.2s: fade out (0.015625 of cycle)
     -->
-    <g font-size="17" font-weight="400" fill="#A5F3FC" letter-spacing="1">
+    <g font-size="17" font-weight="400" fill="#A5F3FC" letter-spacing="1" opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="1s" fill="freeze" begin="1.5s"/>
+      
       <!-- 1. Distributed Computing (0.0s - 3.2s) -->
-      <text x="600" y="178" opacity="0">
+      <text x="600" y="188" opacity="0">
         Distributed Computing
         <animate attributeName="opacity" 
                  values="0;0;1;1;0" 
@@ -269,7 +271,7 @@
       </text>
 
       <!-- 2. Systems Engineering (3.2s - 6.4s) -->
-      <text x="600" y="178" opacity="0">
+      <text x="600" y="188" opacity="0">
         Systems Engineering
         <animate attributeName="opacity" 
                  values="0;0;1;1;0" 
@@ -278,7 +280,7 @@
       </text>
 
       <!-- 3. Full-Stack Development (6.4s - 9.6s) -->
-      <text x="600" y="178" opacity="0">
+      <text x="600" y="188" opacity="0">
         Full-Stack Development
         <animate attributeName="opacity" 
                  values="0;0;1;1;0" 
@@ -287,7 +289,7 @@
       </text>
 
       <!-- 4. UI/UX &amp; Interaction Design (9.6s - 12.8s) -->
-      <text x="600" y="178" opacity="0">
+      <text x="600" y="188" opacity="0">
         UI/UX &amp; Interaction Design
         <animate attributeName="opacity" 
                  values="0;0;1;1;0" 
@@ -296,7 +298,7 @@
       </text>
 
       <!-- 5. Creative Technology (12.8s - 16.0s) -->
-      <text x="600" y="178" opacity="0">
+      <text x="600" y="188" opacity="0">
         Creative Technology
         <animate attributeName="opacity" 
                  values="0;0;1;1;0" 
@@ -305,8 +307,8 @@
       </text>
     </g>
 
-    <!-- Subtle accent line below descriptor -->
-    <line x1="480" y1="200" x2="720" y2="200" stroke="#D9AD36" stroke-width="1.2" opacity="0.5">
+    <!-- Subtle accent line below subtitle, inside panel -->
+    <line x1="480" y1="192" x2="720" y2="192" stroke="#D9AD36" stroke-width="1.2" opacity="0.5">
       <animate attributeName="stroke-dashoffset" values="240;-240" dur="4s" repeatCount="indefinite"/>
       <animate attributeName="stroke-dasharray" values="120,120" dur="4s" repeatCount="indefinite"/>
     </line>
